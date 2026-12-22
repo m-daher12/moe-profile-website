@@ -2,6 +2,8 @@
 
 A personal portfolio for Mohammad Daher, Networking & Security Engineer. React, TypeScript, Vite, Tailwind CSS, Motion, and Lucide power a static application with original SVG network illustrations. No database, paid API, authentication, or backend is needed.
 
+Website: [m-daher12.github.io/moe-profile-website](https://m-daher12.github.io/moe-profile-website/). Source: [m-daher12/moe-profile-website](https://github.com/m-daher12/moe-profile-website).
+
 ## Local development
 
 Use Node.js 22.22.2 or later in the Node 22 line, or Node 24.15 or later. A `.nvmrc` selects Node 22. The test environment requires these versions even though Vite itself supports some earlier releases.
@@ -86,7 +88,7 @@ git remote add origin https://github.com/m-daher12/YOUR-REPOSITORY.git
 git push -u origin main
 ```
 
-Substitute the repository name. If Git is already configured, preserve its existing remote and branch. Uploading to an enabled repository can trigger publication; no repository, deployment, or domain purchase has been performed as part of local development.
+The repository is configured as `m-daher12/moe-profile-website`, with GitHub Actions as the Pages source and HTTPS enforced. Future pushes to `main` run the tests, build, and deployment automatically. The setup commands above are only needed when creating another repository; preserve the existing remote and branch when updating this one.
 
 ## Purchased domain and HTTPS
 
